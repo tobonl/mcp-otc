@@ -1,0 +1,24 @@
+{
+  "name": "mcp-otc",
+  "version": "1.0.0",
+  "description": "MCP server for Open Telekom Cloud documentation",
+  "type": "module",
+  "bin": {
+    "mcp-otc": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-html-parser": "^6.1.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0"
+  }
+}
